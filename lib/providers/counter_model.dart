@@ -1,0 +1,21 @@
+import 'package:material_ui/material_ui.dart';
+
+class CounterModel extends ChangeNotifier {
+  int _count = 0;
+  int get count => _count;
+
+  void increament() {
+    _count++;
+    notifyListeners();
+  }
+
+  void decreament() {
+    _count--;
+    notifyListeners();
+  }
+
+  void reset() {
+    _count = 0;
+    notifyListeners();
+  }
+}
